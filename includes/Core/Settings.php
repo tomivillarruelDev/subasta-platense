@@ -40,7 +40,7 @@ class Settings {
 		// 3. Agregar campo
 		add_settings_field(
 			'example_field',
-			__( 'Campo de Ejemplo', Config::text_domain() ),
+			__( 'ID de Categoría', Config::text_domain() ),
 			[ $this, 'render_example_field' ],
 			Config::menu_slug(),
 			Config::prefix() . '_section_general'
