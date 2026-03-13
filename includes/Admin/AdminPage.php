@@ -12,9 +12,9 @@
 
 declare( strict_types=1 );
 
-namespace MyPlugin\Admin;
+namespace SubastaPlatense\Admin;
 
-use MyPlugin\Core\Config;
+use SubastaPlatense\Core\Config;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -26,8 +26,8 @@ class AdminPage {
 	 * Registra la página en el menú lateral del wp-admin.
 	 * Hook: admin_menu
 	 *
-	 * Config::menu_slug() → "my-plugin-settings"
-	 * Config::name()      → "My Plugin"
+	 * Config::menu_slug() → "subasta-platense-settings"
+	 * Config::name()      → "Subasta Platense"
 	 */
 	public function register_menu(): void {
 		add_menu_page(
@@ -45,9 +45,9 @@ class AdminPage {
 	 * Encola CSS y JS SÓLO cuando el usuario está en la página del plugin.
 	 * Hook: admin_enqueue_scripts
 	 *
-	 * Config::asset('admin')  → handle "my-plugin-admin"
-	 * Config::js_object()     → nombre del objeto JS "MyPluginAdmin"
-	 * Config::nonce('admin')  → action del nonce "my_plugin_admin"
+	 * Config::asset('admin')  → handle "subasta-platense-admin"
+	 * Config::js_object()     → nombre del objeto JS "SubastaPlatenseAdmin"
+	 * Config::nonce('admin')  → action del nonce "subasta_platense_admin"
 	 *
 	 * @param string $hook Slug de la página actual del wp-admin.
 	 */

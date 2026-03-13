@@ -23,10 +23,10 @@ Este script reemplaza automáticamente los identificadores en todos los archivos
 
 | Busca       | Reemplaza por   | Dónde aparece                         |
 | ----------- | --------------- | ------------------------------------- |
-| `MyPlugin`  | `MyNewPlugin`   | namespace, use, autoloader, objeto JS |
-| `my-plugin` | `my-new-plugin` | text domain, handles, URIs            |
-| `my_plugin` | `my_new_plugin` | opciones BD, nonces, cron hooks       |
-| `My Plugin` | `My New Plugin` | header del plugin, menú admin         |
+| `SubastaPlatense`  | `MyNewPlugin`   | namespace, use, autoloader, objeto JS |
+| `subasta-platense` | `my-new-plugin` | text domain, handles, URIs            |
+| `subasta_platense` | `my_new_plugin` | opciones BD, nonces, cron hooks       |
+| `Subasta Platense` | `My New Plugin` | header del plugin, menú admin         |
 
 Además, el script renombra `plugin.php` → `my-new-plugin.php` y actualiza `plugin.config.php`.
 
@@ -127,22 +127,22 @@ plugin-esqueleto/
 └── languages/                   ← .pot / .po / .mo para traducciones
 ```
 
-## Identificadores derivados del slug `my-plugin`
+## Identificadores derivados del slug `subasta-platense`
 
 | Método                      | Devuelve                  |
 | --------------------------- | ------------------------- |
-| `Config::slug()`            | `my-plugin`               |
-| `Config::prefix()`          | `my_plugin`               |
-| `Config::text_domain()`     | `my-plugin`               |
-| `Config::namespace_root()`  | `MyPlugin`                |
-| `Config::asset('admin')`    | `my-plugin-admin`         |
-| `Config::option('version')` | `my_plugin_version`       |
-| `Config::nonce('admin')`    | `my_plugin_admin`         |
-| `Config::cron_hook('sync')` | `my_plugin_sync`          |
-| `Config::menu_slug()`       | `my-plugin-settings`      |
-| `Config::options_group()`   | `my_plugin_options_group` |
-| `Config::js_object()`       | `MyPluginAdmin`           |
-| `Config::shortcode()`       | `my_plugin`               |
+| `Config::slug()`            | `subasta-platense`               |
+| `Config::prefix()`          | `subasta_platense`               |
+| `Config::text_domain()`     | `subasta-platense`               |
+| `Config::namespace_root()`  | `SubastaPlatense`                |
+| `Config::asset('admin')`    | `subasta-platense-admin`         |
+| `Config::option('version')` | `subasta_platense_version`       |
+| `Config::nonce('admin')`    | `subasta_platense_admin`         |
+| `Config::cron_hook('sync')` | `subasta_platense_sync`          |
+| `Config::menu_slug()`       | `subasta-platense-settings`      |
+| `Config::options_group()`   | `subasta_platense_options_group` |
+| `Config::js_object()`       | `SubastaPlatenseAdmin`           |
+| `Config::shortcode()`       | `subasta_platense`               |
 
 ## Requisitos
 
@@ -152,7 +152,7 @@ plugin-esqueleto/
 ## Shortcode
 
 ```
-[my_plugin title="Bienvenido" color="#e44d26"]
+[subasta_platense title="Bienvenido" color="#e44d26"]
 ```
 ```
 

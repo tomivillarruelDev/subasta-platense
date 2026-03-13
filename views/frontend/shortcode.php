@@ -1,6 +1,6 @@
 <?php
 /**
- * Vista del shortcode [my_plugin]..
+ * Vista del shortcode [subasta_platense]..
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -21,10 +21,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 //   - Combinar ambos según lógica condicional en Frontend.php
 // ─────────────────────────────────────────────────────────────────────────────
 ?>
-<div class="my-plugin-wrapper" style="color: <?php echo esc_attr( $atts['color'] ); ?>;">
+<div class="subasta-platense-wrapper" style="color: <?php echo esc_attr( $atts['color'] ); ?>;">
 	<h2><?php echo esc_html( $atts['title'] ); ?></h2>
 	<?php if ( $content ) : ?>
-		<div class="my-plugin-content">
+		<div class="subasta-platense-content">
 			<?php echo wp_kses_post( $content ); ?>
 		</div>
 	<?php endif; ?>

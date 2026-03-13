@@ -1,7 +1,7 @@
 <?php
 /**
- * Plugin Name:       My Plugin
- * Plugin URI:        https://mysitioweb.com/my-plugin
+ * Plugin Name:       Subasta Platense
+ * Plugin URI:        https://mysitioweb.com/subasta-platense
  * Description:       Descripción breve de lo que hace el plugin.
  * Version:           1.0.0
  * Requires at least: 5.8
@@ -10,7 +10,7 @@
  * Author URI:        https://mysitioweb.com
  * License:           GPL v2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       my-plugin
+ * Text Domain:       subasta-platense
  * Domain Path:       /languages
  *
  * ─────────────────────────────────────────────────────────────────────────────
@@ -35,15 +35,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 // ── 1. Carga de Config ────────────────────────────────────────────────────────
 require_once __DIR__ . '/includes/Core/Config.php';
 
-\MyPlugin\Core\Config::init(
+\SubastaPlatense\Core\Config::init(
 	require __DIR__ . '/plugin.config.php',
 	__FILE__
 );
 
 // ── 2. Autoloader PSR-4 ────────────────────────────────────────────────────────
 spl_autoload_register( static function ( string $class ): void {
-	$namespace_root = 'MyPlugin\\';
-	$base_dir       = \MyPlugin\Core\Config::dir() . 'includes/';
+	$namespace_root = 'SubastaPlatense\\';
+	$base_dir       = \SubastaPlatense\Core\Config::dir() . 'includes/';
 	$len            = strlen( $namespace_root );
 
 	if ( strncmp( $namespace_root, $class, $len ) !== 0 ) {
@@ -56,16 +56,16 @@ spl_autoload_register( static function ( string $class ): void {
 		try {
 			require $file;
 		} catch ( \Throwable $e ) {
-			error_log( sprintf( '[MyPlugin Autoloader] Error cargando %s: %s', $file, $e->getMessage() ) );
+			error_log( sprintf( '[SubastaPlatense Autoloader] Error cargando %s: %s', $file, $e->getMessage() ) );
 		}
 	}
 } );
 
 // ── 3. Lifecycle Hooks ─────────────────────────────────────────────────────────
-register_activation_hook(   __FILE__, [ \MyPlugin\Core\Activator::class,   'activate'   ] );
-register_deactivation_hook( __FILE__, [ \MyPlugin\Core\Deactivator::class, 'deactivate' ] );
+register_activation_hook(   __FILE__, [ \SubastaPlatense\Core\Activator::class,   'activate'   ] );
+register_deactivation_hook( __FILE__, [ \SubastaPlatense\Core\Deactivator::class, 'deactivate' ] );
 
 // ── 4. Boot ────────────────────────────────────────────────────────────────────
 add_action( 'plugins_loaded', static function (): void {
-	( new \MyPlugin\Core\Plugin() )->run();
+	( new \SubastaPlatense\Core\Plugin() )->run();
 } );

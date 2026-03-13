@@ -10,23 +10,23 @@
  * uninstall.php antes de que el autoloader esté activo.
  *
  * ── TABLA DE DERIVACIONES ────────────────────────────────────────────────────
- *  slug       → "my-plugin"      (configurado en plugin.config.php)
- *  prefix     → "my_plugin"      (slug con guiones reemplazados por _)
- *  text_domain→ "my-plugin"      (= slug, convención de WP)
- *  asset()    → "my-plugin-{n}"  (slug + nombre del asset)
- *  option()   → "my_plugin_{k}"  (prefix + clave)
- *  nonce()    → "my_plugin_{n}"  (prefix + nombre)
- *  cron_hook()→ "my_plugin_{n}"  (prefix + nombre)
- *  menu_slug()→ "my-plugin-{p}"  (slug + página)
- *  options_group() → "my_plugin_options_group"
- *  js_object()     → "MyPluginAdmin"   (namespace_root + "Admin")
- *  shortcode()     → "my_plugin"       (= prefix)
+ *  slug       → "subasta-platense"      (configurado en plugin.config.php)
+ *  prefix     → "subasta_platense"      (slug con guiones reemplazados por _)
+ *  text_domain→ "subasta-platense"      (= slug, convención de WP)
+ *  asset()    → "subasta-platense-{n}"  (slug + nombre del asset)
+ *  option()   → "subasta_platense_{k}"  (prefix + clave)
+ *  nonce()    → "subasta_platense_{n}"  (prefix + nombre)
+ *  cron_hook()→ "subasta_platense_{n}"  (prefix + nombre)
+ *  menu_slug()→ "subasta-platense-{p}"  (slug + página)
+ *  options_group() → "subasta_platense_options_group"
+ *  js_object()     → "SubastaPlatenseAdmin"   (namespace_root + "Admin")
+ *  shortcode()     → "subasta_platense"       (= prefix)
  * ─────────────────────────────────────────────────────────────────────────────
  */
 
 declare( strict_types=1 );
 
-namespace MyPlugin\Core;
+namespace SubastaPlatense\Core;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;

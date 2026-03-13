@@ -8,9 +8,9 @@
 
 declare( strict_types=1 );
 
-namespace MyPlugin\Frontend;
+namespace SubastaPlatense\Frontend;
 
-use MyPlugin\Core\Config;
+use SubastaPlatense\Core\Config;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -72,7 +72,7 @@ class Frontend {
 
 		$atts = shortcode_atts(
 			[
-				'title' => __( 'Hola desde My Plugin', Config::text_domain() ),
+				'title' => __( 'Hola desde Subasta Platense', Config::text_domain() ),
 				'color'  => '#000000',
 			],
 			$atts,

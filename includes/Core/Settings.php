@@ -5,7 +5,7 @@
 
 declare( strict_types=1 );
 
-namespace MyPlugin\Core;
+namespace SubastaPlatense\Core;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;

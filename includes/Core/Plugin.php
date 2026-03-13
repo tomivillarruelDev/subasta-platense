@@ -9,10 +9,10 @@
 
 declare( strict_types=1 );
 
-namespace MyPlugin\Core;
+namespace SubastaPlatense\Core;
 
-use MyPlugin\Admin\AdminPage;
-use MyPlugin\Frontend\Frontend;
+use SubastaPlatense\Admin\AdminPage;
+use SubastaPlatense\Frontend\Frontend;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -55,7 +55,7 @@ class Plugin {
 
 	// ── Hooks del frontend (sitio público) ────────────────────────────────────
 	// Config::shortcode() devuelve el tag del shortcode en snake_case.
-	// Ej: "my_plugin" → [my_plugin title="Hola"]
+	// Ej: "subasta_platense" → [subasta_platense title="Hola"]
 	private function register_frontend_hooks(): void {
 		$frontend = new Frontend();
 		add_action( 'wp_enqueue_scripts', [ $frontend, 'register_assets' ] );

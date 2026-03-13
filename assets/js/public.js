@@ -9,6 +9,6 @@
   "use strict";
 
   $(document).ready(function () {
-    console.log("My Plugin listo.");
+    console.log("Subasta Platense listo.");
   });
 })(jQuery);

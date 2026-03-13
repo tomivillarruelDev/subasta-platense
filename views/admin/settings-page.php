@@ -4,12 +4,12 @@
  *
  * Template puro: sólo HTML + PHP de presentación. La lógica en AdminPage.php.
  *
- * Config::options_group() → "my_plugin_options_group"
- * Config::menu_slug()     → "my-plugin-settings"
- * Config::text_domain()   → "my-plugin"
+ * Config::options_group() → "subasta_platense_options_group"
+ * Config::menu_slug()     → "subasta-platense-settings"
+ * Config::text_domain()   → "subasta-platense"
  */
 
-use MyPlugin\Core\Config;
+use SubastaPlatense\Core\Config;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;

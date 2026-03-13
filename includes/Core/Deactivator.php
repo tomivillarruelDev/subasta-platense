@@ -9,12 +9,12 @@
  *
  * NO eliminar datos del usuario aquí; eso corresponde a uninstall.php.
  *
- * Config::cron_hook('cron_event') → "my_plugin_cron_event"
+ * Config::cron_hook('cron_event') → "subasta_platense_cron_event"
  */
 
 declare( strict_types=1 );
 
-namespace MyPlugin\Core;
+namespace SubastaPlatense\Core;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;

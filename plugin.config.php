@@ -22,8 +22,8 @@
  */
 
 return [
-	'slug'    => 'my-plugin',
-	'name'    => 'My Plugin',
+	'slug'    => 'subasta-platense',
+	'name'    => 'Subasta Platense',
 	'version' => '1.0.0',
-	'author'  => 'Your Name',
+	'author'  => 'Tomas',
 ];

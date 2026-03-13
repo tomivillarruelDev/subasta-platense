@@ -1,13 +1,13 @@
 /**
  * JavaScript del panel de administración.
  *
- * El objeto `MyPluginAdmin` es inyectado desde PHP con wp_localize_script()
+ * El objeto `SubastaPlatenseAdmin` es inyectado desde PHP con wp_localize_script()
  * a través de AdminPage::enqueue_assets() → Config::js_object().
  *
- *   MyPluginAdmin.ajax_url  → URL del endpoint AJAX de WordPress
- *   MyPluginAdmin.nonce     → Token de seguridad para peticiones AJAX
+ *   SubastaPlatenseAdmin.ajax_url  → URL del endpoint AJAX de WordPress
+ *   SubastaPlatenseAdmin.nonce     → Token de seguridad para peticiones AJAX
  *
- * IMPORTANTE: el nombre `MyPluginAdmin` se sincroniza automáticamente con
+ * IMPORTANTE: el nombre `SubastaPlatenseAdmin` se sincroniza automáticamente con
  * Config::js_object() al correr bin/rename-plugin.php.
  */
 
@@ -18,7 +18,7 @@
 
 		// Ejemplo de petición AJAX al backend de WordPress.
 		// $.post( config.ajax_url, {
-		//     action: 'my_plugin_accion',   // Debe coincidir con wp_ajax_{action}
+		//     action: 'subasta_platense_accion',   // Debe coincidir con wp_ajax_{action}
 		//     nonce:  config.nonce,
 		//     dato:   'valor'
 		// } ).done( function ( response ) {
@@ -27,4 +27,4 @@
 
 	} );
 
-} )( jQuery, MyPluginAdmin );
+} )( jQuery, SubastaPlatenseAdmin );
