@@ -1,0 +1,14 @@
+/**
+ * Estilos del frontend (sitio público).
+ * Se cargan en todas las páginas del sitio donde esté activo el plugin.
+ * Para optimizar, condicioná la carga sólo donde sea necesario.
+ */
+
+.my-plugin-wrapper {
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.my-plugin-content {
+  margin-top: 8px;
+}
