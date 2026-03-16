@@ -63,10 +63,10 @@ class Frontend
         }
 
         // ── LÓGICA PERSONALIZADA ──────────────────────────────────────────────
-// 1. Traemos las opciones que el cliente guardó en el panel de WordPress
+        // 1. Traemos las opciones que el cliente guardó en el panel de WordPress
         $options = get_option(Config::option('settings'));
 
-        // 2. Buscamos el valor del panel. Si el cliente lo dejó vacío por error, usamos 171 como salvavidas.
+        // 2. Buscamos el valor del panel. Si el cliente lo dejó vacío por error, usamos 171.
         $category_id = !empty($options['example_field']) ? (int) $options['example_field'] : 171;
 
         $query = new \WP_Query([
