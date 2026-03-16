@@ -36,7 +36,7 @@ class AdminPage {
 			'manage_options',          // Capacidad mínima requerida
 			Config::menu_slug(),       // Slug único de la página
 			[ $this, 'render_page' ],  // Callback que dibuja el HTML
-			'dashicons-admin-plugins', // Icono (Dashicon o URL de imagen)
+			'dashicons-megaphone',     // Icono (Dashicon o URL de imagen)
 			80                         // Posición en el menú
 		);
 	}
