@@ -22,6 +22,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 // ─────────────────────────────────────────────────────────────────────────────
 ?>
 <div class="subasta-platense-wrapper" style="color: <?php echo esc_attr( $atts['color'] ); ?>;">
-	<!-- <?php echo do_shortcode('[elementor-template id="24637"]'); ?> -->
+	<?php
+	// Recuperamos las opciones usando el prefijo dinámico de la clase Config
+	$options             = get_option( \SubastaPlatense\Core\Config::option( 'settings' ) );
+	$elementor_shortcode = $options['elementor_shortcode'] ?? '';
+
+	if ( ! empty( $elementor_shortcode ) ) {
+		echo do_shortcode( $elementor_shortcode );
+	} else {
+		echo '<!-- Shortcode de Elementor no configurado en los ajustes del plugin -->';
+	}
+	?>
 	 <p>Tenemos productos categoría subasta</p>
 </div>

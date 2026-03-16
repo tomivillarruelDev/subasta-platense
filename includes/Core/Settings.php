@@ -37,11 +37,20 @@ class Settings {
 			Config::menu_slug()
 		);
 
-		// 3. Agregar campo
+		// 3. Agregar campo ID de Categoría
 		add_settings_field(
 			'example_field',
 			__( 'ID de Categoría', Config::text_domain() ),
 			[ $this, 'render_example_field' ],
+			Config::menu_slug(),
+			Config::prefix() . '_section_general'
+		);
+
+		// 4. Agregar campo para Shortcode de Elementor
+		add_settings_field(
+			'elementor_shortcode',
+			__( 'Shortcode de Elementor para el Carrusel', Config::text_domain() ),
+			[ $this, 'render_elementor_shortcode_field' ],
 			Config::menu_slug(),
 			Config::prefix() . '_section_general'
 		);
@@ -58,6 +67,10 @@ class Settings {
 
 		if ( isset( $input['example_field'] ) ) {
 			$sanitized['example_field'] = sanitize_text_field( $input['example_field'] );
+		}
+
+		if ( isset( $input['elementor_shortcode'] ) ) {
+			$sanitized['elementor_shortcode'] = sanitize_text_field( $input['elementor_shortcode'] );
 		}
 
 		return $sanitized;
@@ -79,6 +92,20 @@ class Settings {
 
 		printf(
 			'<input type="text" name="%s[example_field]" value="%s" class="regular-text" />',
+			esc_attr( Config::option( 'settings' ) ),
+			esc_attr( $val )
+		);
+	}
+
+	/**
+	 * Dibuja el input para el shortcode de Elementor.
+	 */
+	public function render_elementor_shortcode_field(): void {
+		$options = get_option( Config::option( 'settings' ) );
+		$val     = $options['elementor_shortcode'] ?? '';
+
+		printf(
+			'<input type="text" name="%s[elementor_shortcode]" value="%s" class="regular-text" placeholder="[elementor-template id=\"123\"]" />',
 			esc_attr( Config::option( 'settings' ) ),
 			esc_attr( $val )
 		);
