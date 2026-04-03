@@ -115,4 +115,28 @@ class Frontend
         include Config::dir() . 'views/frontend/shortcode.php';
         return ob_get_clean();
     }
+
+    /**
+     * Filtra las subastas vencidas en los widgets de Elementor
+     * que tengan el Query ID: "filtrar_vencidas"
+     */
+    public function filtrar_subastas_vencidas_elementor($query)
+    {
+        // Obtenemos los filtros que ya tenga Elementor
+        $meta_query = $query->get('meta_query');
+        if (!$meta_query) {
+            $meta_query = [];
+        }
+
+        // Le inyectamos tu validación de tiempo
+        $meta_query[] = [
+            'key' => '_yith_auction_to',
+            'value' => time(),
+            'compare' => '>',
+            'type' => 'NUMERIC',
+        ];
+
+        // Guardamos los nuevos filtros
+        $query->set('meta_query', $meta_query);
+    }
 }

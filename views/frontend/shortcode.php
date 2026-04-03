@@ -33,5 +33,4 @@ if ( ! defined( 'ABSPATH' ) ) {
 		echo '<!-- Shortcode de Elementor no configurado en los ajustes del plugin -->';
 	}
 	?>
-	 <p>Tenemos productos categoría subasta</p>
 </div>
